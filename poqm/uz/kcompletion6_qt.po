@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2008-05-30 17:29+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:43+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -19,74 +19,59 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 
 #: khistorycombobox.cpp:201
-#, fuzzy
-#| msgid "Clear &History"
 msgctxt "KHistoryComboBox|@action:inmenu"
 msgid "Clear &History"
-msgstr "Tarixni &boʻshatish"
+msgstr "Tarixni &tozalaş"
 
 #: klineedit.cpp:93
-#, fuzzy
 msgctxt "KLineEdit|Italic placeholder text in line edits: 0 no, 1 yes"
 msgid "1"
-msgstr "%1%"
+msgstr "1"
 
 #: klineedit.cpp:910
-#, fuzzy
-#| msgid "C&lear"
 msgctxt "KLineEdit|@action:inmenu"
 msgid "C&lear"
-msgstr "T&ozalash"
+msgstr "&Tozalaş"
 
 #: klineedit.cpp:924
-#, fuzzy
 msgctxt "KLineEdit|@title:menu"
 msgid "Text Completion"
-msgstr "Matnni tugatish"
+msgstr "Matnni töldiriş"
 
 #: klineedit.cpp:932
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: klineedit.cpp:933
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Manual"
-msgstr "Qoʻlbola"
+msgstr "Qölda"
 
 #: klineedit.cpp:934
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Automatic"
 msgstr "Avtomatik"
 
 #: klineedit.cpp:935
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Dropdown List"
-msgstr "Pastga tushar roʻyxat"
+msgstr "Oçiluvçi röyxat"
 
 #: klineedit.cpp:936
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Short Automatic"
 msgstr "Qisqa avtomatik"
 
 #: klineedit.cpp:937
-#, fuzzy
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Dropdown List && Automatic"
-msgstr "Pastga tushar roʻyxat"
+msgstr "Oçiluvçi röyxat && Avtomatik"
 
 #: klineedit.cpp:967
-#, fuzzy
-#| msgctxt "Encodings menu"
-#| msgid "Default"
 msgctxt "KLineEdit|@item:inmenu Text Completion"
 msgid "Default"
-msgstr "Andoza"
+msgstr "Standart"
 
 #, fuzzy
 #~ msgctxt "KLineEdit|@action:button Clear current text in the line edit"
